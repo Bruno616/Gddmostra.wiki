@@ -1,6 +1,7 @@
 1. Informações Gerais
 1.1. Título do Jogo
 Título: Defense of Universe
+
 1.2. Plataforma
 Plataforma: Nosso jogo estará disponivel apenas em computadores. Por uma questão técnica e lógica.
 1.3. Gênero
